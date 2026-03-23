@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proxim OS | aura_uiux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="bg"></div>
+  <section class="hero-section">
+    <div class="wrapper">
+      <div class="content">
+        <p class="gradient-text bold">Proxim</p>
+        <h1 class="gradient-text">OS</h1>
+      </div>
+    </div>
+  </section>
+  <section class="info-section">
+    <div class="wrapper">
+      <div class="element blur">
+        <p class="gradient-text bit-bold tiny">Gradient</p>
+        <p class="gradient-text small">Curved UI</p>
+      </div>
+      <div class="image">
+        <img src="./images/1.png" alt="Phone Image 1" />
+      </div>
+    </div>
+  </section>
+  <section class="separator-section">
+    <div class="wrapper">
+      <div class="element no-blur center">
+        <p class="gradient-text small">with</p>
+      </div>
+    </div>
+  </section>
+  <section class="info-section">
+    <div class="wrapper">
+      <div class="element phone blur">
+        <p class="gradient-text bit-bold tiny">impressive</p>
+        <p class="gradient-text small">Light</p>
+      </div>  
+      <div class="image">
+        <img src="./images/2.png" alt="Phone Image 2" />
+      </div>
+      <div class="element not-phone">
+        <p class="gradient-text bit-bold tiny">impressive</p>
+        <p class="gradient-text small">Light</p>
+      </div>
+    </div>
+  </section>
+  <section class="separator-section">
+    <div class="wrapper">
+      <div class="element no-blur center">
+        <p class="gradient-text small">&</p>
+      </div>
+    </div>
+  </section>
+  <section class="info-section">
+    <div class="wrapper">
+      <div class="element blur">
+        <p class="gradient-text bit-bold tiny">stuffed with</p>
+        <p class="gradient-text small">Dark too!...</p>
+      </div>
+      <div class="image">
+        <img src="./images/3.png" alt="Phone Image 1" />
+      </div>
+    </div>
+  </section>
+  <section class="separator-section">
+    <div class="wrapper">
+      <div class="element no-blur center">
+        <p class="gradient-text small">designed</p>
+      </div>
+    </div>
+  </section>
+  <section class="info-section">
+    <div class="wrapper">
+      <div class="element phone blur">
+        <p class="gradient-text bit-bold tiny">specially, just like</p>
+        <p class="gradient-text small">Glassssy...!</p>
+      </div>
+      <div class="image">
+        <img src="./images/4.png" alt="Phone Image 1" />
+      </div>
+      <div class="element not-phone">
+        <p class="gradient-text bit-bold tiny">specially, just like</p>
+        <p class="gradient-text small">Glassssy...!</p>
+      </div>
+    </div>
+  </section>
+  <section class="separator-section">
+    <div class="wrapper">
+      <div class="element no-blur center">
+        <p class="gradient-text small">and</p>
+      </div>
+    </div>
+  </section>
+  <section class="info-section">
+    <div class="wrapper">
+      <div class="element blur">
+        <p class="gradient-text bit-bold tiny">what stops a device with an</p>
+        <p class="gradient-text small">AI Companion</p>
+      </div>
+      <div class="image">
+        <img src="./images/5.png" alt="Phone Image 1" />
+      </div>
+    </div>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script>
+    const lenis = new Lenis({
+      wheelMultiplier: 0.75
+    });
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+    requestAnimationFrame(raf);
+  </script>
+</body>
+
+</html>
